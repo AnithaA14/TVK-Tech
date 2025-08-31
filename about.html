@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TVK Technology | About</title>
+  <link rel="icon" type="image/png" href="images/logo.jpg">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Bootstrap CSS for carousel -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Reset & base styles */
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: Arial, sans-serif; background: #f4f4f9; color:#333; line-height:1.6; }
+
+    /* Header */
+    header { background: #0a3d62; }
+    .navbar { display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; }
+    .logo { display:flex; align-items:center; color:white; font-size:20px; font-weight:bold; }
+    .logo img { width:48px; height:48px; border-radius:50%; object-fit:cover; margin-right:10px; }
+    .nav-links { list-style:none; display:flex; gap:20px; }
+    .nav-links a { color:white; text-decoration:none; padding:5px 10px; transition:0.3s; }
+    .nav-links a:hover, .nav-links a.active { background:#ffdd59; color:#0a3d62; border-radius:5px; }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(17,32,100,0.6), rgba(6,35,116,0.6)), url('images/background.jpg') no-repeat center center;
+      background-size: cover; text-align:center; color:white; padding:80px 20px; border-radius:15px; margin:20px;
+    }
+    .hero h1 { font-size:42px; margin-bottom:10px; }
+    .hero p { font-size:18px; max-width:700px; margin:0 auto; }
+    .hero a { display:inline-block; margin-top:15px; padding:12px 25px; background:#ffdd59; color:#0a3d62; text-decoration:none; border-radius:6px; font-weight:bold; font-size:16px; transition:0.3s; }
+    .hero a:hover { background:#ffc107; }
+
+    /* Content Section */
+    .content { padding:50px 30px; max-width:1000px; margin:auto; }
+    .section { margin-bottom:40px; }
+    .section h2 { color:#0a3d62; margin-bottom:15px; font-weight:bold; display:flex; align-items:center; gap:10px; }
+    .section h2 i { color:#ffdd59; }
+    .values-list { list-style:none; padding-left:0; }
+    .values-list li { background:#dcdef1; margin:8px 0; padding:12px 15px; border-left:5px solid #0a3d62; border-radius:5px; font-weight:bold; display:flex; align-items:center; gap:8px; }
+
+    /* Featured Articles */
+    .featured-articles { padding:50px 20px; background:#f8f9fa; border-radius:12px; text-align:center; margin-bottom:50px; }
+    .featured-articles h2 { font-size:32px; margin-bottom:30px; }
+    .featured-articles .article { margin-bottom:25px; }
+    .featured-articles .article h4 { color:#013975; font-weight:bold; margin-bottom:5px; }
+    .featured-articles .article p { color:#333; font-size:16px; margin-bottom:5px; }
+    .featured-articles p.category { color:#555; font-size:14px; margin-bottom:10px; }
+
+    /* Testimonials */
+    .testimonial { padding:50px 20px; text-align:center; margin-bottom:50px; }
+    .testimonial h2 { color:#0a3d62; font-weight:bold; margin-bottom:30px; }
+    .testimonial p { color:#555; font-size:18px; }
+
+    /* Latest News */
+    .latest-news { padding:50px 20px; background:#f8f9fa; border-radius:12px; margin-bottom:50px; }
+    .latest-news h2 { color:#0a3d62; font-weight:bold; font-size:32px; margin-bottom:30px; text-align:center; }
+    .latest-news .card { border:none; box-shadow:0 4px 12px rgba(0,0,0,0.1); border-radius:12px; transition:transform 0.3s; }
+    .latest-news .card-body { padding:25px; }
+    .latest-news .card-title { color:#013975; font-weight:bold; }
+    .latest-news .card-text { color:#333; }
+
+    /* Footer */
+    footer { background:#0a3d62; text-align:center; color:white; padding:15px; margin-top:30px; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .navbar { flex-direction:column; gap:10px; }
+      .nav-links { flex-direction:column; gap:10px; }
+      .hero { padding:60px 10px; }
+      .hero h1 { font-size:32px; }
+      .hero p { font-size:16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="images/logo.jpg" alt="TVK Logo">
+        TVK Technology
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html"><strong>Home</strong></a></li>
+        <li><a href="about.html" class="active"><strong>About</strong></a></li>
+        <li><a href="services.html"><strong>Services</strong></a></li>
+        <li><a href="career.html"><strong>Career</strong></a></li>
+        <li><a href="contact.html"><strong>Contact</strong></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <style>
+  /* General Section Animation */
+  section {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s forwards;
+  }
+
+  /* Staggered delay for multiple sections */
+  section:nth-of-type(1) { animation-delay: 0.2s; } /* Hero */
+  section:nth-of-type(2) { animation-delay: 0.4s; } /* About Content */
+
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Hero Section Styling */
+  .hero {
+    background: linear-gradient(rgba(17, 32, 100, 0.6), rgba(6, 35, 116, 0.6)),
+                url('images/background.jpg') no-repeat center center;
+    background-size: cover;
+    text-align: center;
+    color: white;
+    padding: 80px 20px;
+    border-radius: 15px;
+    margin: 20px;
+    transition: transform 0.5s;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+  }
+
+  .hero p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .hero a {
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 25px;
+    background:#ffdd59;
+    color:#0a3d62;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+    font-size:16px;
+    transition:0.3s, transform 0.3s;
+  }
+
+  .hero a:hover {
+    background:#ffc107;
+    transform: translateY(-3px);
+  }
+
+  /* About Content Section */
+  .content .section {
+    padding: 30px 0;
+    max-width: 900px;
+    margin: auto;
+    border-bottom: 1px solid #ddd;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s forwards;
+  }
+
+  .content .section:nth-child(1) { animation-delay: 0.5s; }
+  .content .section:nth-child(2) { animation-delay: 0.7s; }
+
+  .values-list {
+    list-style: disc;
+    padding-left: 20px;
+    margin-top: 10px;
+  }
+
+  .values-list li {
+    margin-bottom: 8px;
+    font-weight: bold;
+  }
+
+</style>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>About TVK Technology</h1>
+  <p>We deliver innovative IT solutions, advanced training in AI & Cloud, and reliable support to help businesses and individuals grow in the digital era.</p>
+  <a href="services.html">Explore Services</a>
+</section>
+
+<!-- About Content Section -->
+<section class="content">
+  <div class="section">
+    <h2>From a Single Question to a Nationwide Impact</h2>
+    <p>Our story began when our founder, Arulselvam S, asked a simple but powerful question:<br>
+    <strong>"How can we unlock the immense potential of brilliant minds in India’s small towns and rural areas?"</strong></p>
+    <p>For too long, lack of access to hands-on training stood in the way of ambition. TVK Technologies is the answer—an organization with a dual purpose:</p>
+    <ul class="values-list">
+      <li>Transform individuals into job-ready experts</li>
+      <li>Provide businesses with world-class technology services and talent</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>A Word from Our Founder</h2>
+    <p><em>“My vision is to build one of India’s most trusted placement engines, especially for those who’ve been overlooked or underestimated. We're not just training for a job—we’re building careers and strengthening India’s tech ecosystem. This is my life’s work.”</em></p>
+    <p><strong>— Arulselvam S, Founder & CEO</strong></p>
+  </div>
+</section>
+
+  <style>
+  /* General Section Animations */
+  section {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s forwards;
+  }
+
+  section:nth-of-type(1) { animation-delay: 0.2s; }
+  section:nth-of-type(2) { animation-delay: 0.4s; }
+  section:nth-of-type(3) { animation-delay: 0.6s; }
+
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Featured Articles */
+  .featured-articles .article {
+    background: #f8f9fa;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s forwards;
+  }
+
+  .featured-articles .article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+
+  .featured-articles .article:nth-child(1) { animation-delay: 0.2s; }
+  .featured-articles .article:nth-child(2) { animation-delay: 0.4s; }
+  .featured-articles .article:nth-child(3) { animation-delay: 0.6s; }
+  .featured-articles .article:nth-child(4) { animation-delay: 0.8s; }
+  .featured-articles .article:nth-child(5) { animation-delay: 1s; }
+  .featured-articles .article:nth-child(6) { animation-delay: 1.2s; }
+
+  /* Testimonials */
+  .testimonial p {
+    font-size: 18px;
+    color: #555;
+    transition: transform 0.5s, opacity 0.5s;
+  }
+
+  /* Latest News Cards */
+  .latest-news .card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s forwards;
+  }
+
+  .latest-news .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+
+  .latest-news .col-md-3:nth-child(1) { animation-delay: 0.3s; }
+  .latest-news .col-md-3:nth-child(2) { animation-delay: 0.6s; }
+  .latest-news .col-md-3:nth-child(3) { animation-delay: 0.9s; }
+</style>
+
+<!-- Featured Articles Section -->
+<section class="featured-articles">
+  <h2>Featured Articles</h2>
+
+  <div class="article">
+    <h4>Top Full Stack Development Trends to Watch in 2025</h4>
+    <p class="category">Career Advice · April 12, 2025</p>
+    <p>Explore the emerging technologies and frameworks shaping the future of full stack development, and how to stay ahead as a developer.</p>
+  </div>
+
+  <div class="article">
+    <h4>From Zero to Cloud Hero: Your Guide to a Career in AWS</h4>
+    <p class="category">AWS & Cloud · March 30, 2025</p>
+    <p>Understand the essential skills, certifications, and paths for launching a successful cloud engineering career—even if you come from a non-IT background.</p>
+  </div>
+
+  <div class="article">
+    <h4>5 Resume Tips That Help You Get Noticed by Tech Recruiters</h4>
+    <p class="category">Career Advice</p>
+    <p>A strong resume can be your ticket to landing interviews. Learn how to structure it, what to highlight, and common mistakes to avoid.</p>
+  </div>
+
+  <div class="article">
+    <h4>Is DevOps the Right Career for You?</h4>
+    <p class="category">DevOps</p>
+    <p>DevOps is more than a buzzword. Discover the skills, mindset, and real-world impact of this high-demand career path.</p>
+  </div>
+
+  <div class="article">
+    <h4>How One Student Went from Retail to Full Stack Developer in 6 Months</h4>
+    <p class="category">Student Success Stories</p>
+    <p>Real-world transformation: Read how Ramesh made the leap into tech with hands-on mentorship and consistent support from TVK.</p>
+  </div>
+
+  <div class="article">
+    <h4>Cloud or Full Stack: Which Path is Right for You?</h4>
+    <p class="category">AWS & Cloud</p>
+    <p>Deciding between cloud and full stack? This guide helps you evaluate your strengths and choose the best path for your career goals.</p>
+  </div>
+
+  <p style="margin-top:20px; font-weight:bold;">Browse by Category: Career Advice | Full Stack Development | AWS & Cloud | DevOps</p>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonial">
+  <h2>What Our Clients Say</h2>
+  <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <p>“TVK Technology helped us scale our business with smart IT solutions.”</p>
+      </div>
+      <div class="carousel-item">
+        <p>“Amazing workplace and great team support.”</p>
+      </div>
+      <div class="carousel-item">
+        <p>“Highly professional and reliable company.”</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Latest News Section -->
+<section class="latest-news container py-5">
+  <h2>Latest News</h2>
+  <div class="row" style="gap:20px; justify-content:center;">
+    <div class="col-md-3" style="flex:1; min-width:250px;">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Achievement 1</h5>
+          <p class="card-text">TVK won the Best Tech Innovation Award 2025.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3" style="flex:1; min-width:250px;">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Update 2</h5>
+          <p class="card-text">We launched a new AI-powered solution last month.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3" style="flex:1; min-width:250px;">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Article 3</h5>
+          <p class="card-text">Check our latest blog on future of cloud computing.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 TVK Technology. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS for carousel -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

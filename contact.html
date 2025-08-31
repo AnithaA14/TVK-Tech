@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TVK Technology | Contact</title>
+  <link rel="icon" type="image/png" href="images/logo.jpg">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+    }
+    header {
+      background: #0a3d62;
+      padding: 15px 25px;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 20px;
+      font-weight: bold;
+      color: white;
+    }
+    .logo img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 10px;
+    }
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .nav-links a:hover {
+      color: #ffdd59;
+    }
+        /* Hero Section */
+    .hero {
+  background: linear-gradient(rgba(11, 25, 63, 0.6), rgba(8, 31, 71, 0.6)),
+              url('images/background.jpg') no-repeat center center;
+  background-size: cover; /* ensures the image covers the section */
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+  border-radius: 15px;
+  margin: 20px;
+  animation: fadeIn 2s ease-in-out;
+}
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+    section.content {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    }
+    section.content h2 {
+      text-align: center;
+      color: #0a3d62;
+      margin-bottom: 30px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+    button {
+      background: #0a3d62;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #1e3799;
+    }
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      margin-top: 40px;
+      gap: 20px;
+    }
+    .info-card {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1 1 250px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .info-card h3 {
+      color: #0a3d62;
+      margin-bottom: 10px;
+    }
+    .info-card p {
+      margin: 5px 0;
+    }
+    footer {
+      background: #0a3d62;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/logo.jpg" alt="TVK Logo">
+      TVK Technology
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<div class="hero">
+  <h1>Contact Us</h1>
+  <p>Reach out to us for inquiries, support, or partnership opportunities. We’re here to help!</p>
+
+  <!-- Quick Action Buttons -->
+  <div style="margin-top:20px;">
+    <a href="mailto:job@tvktechs.com" 
+       style="background:#ffdd59; color:#0a3d62; padding:12px 25px; 
+              border-radius:8px; text-decoration:none; font-weight:bold; margin:10px; display:inline-block;">
+      Send Email
+    </a>
+    <a href="tel:94439 38850" 
+       style="background:#1e3799; color:white; padding:12px 25px; 
+              border-radius:8px; text-decoration:none; font-weight:bold; margin:10px; display:inline-block;">
+      Call Us
+    </a>
+    <a href="tel:94439 38850" target="_blank"
+       style="background:#25d366; color:white; padding:12px 25px; 
+              border-radius:8px; text-decoration:none; font-weight:bold; margin:10px; display:inline-block;">
+      WhatsApp
+    </a>
+  </div>
+</div>
+
+<!-- Contact Form Section -->
+<section class="content">
+  <h2>Get In Touch</h2>
+  <!-- modify this form HTML and place wherever you want your form -->
+<form
+  action="https://formspree.io/f/xeolonao"
+  method="POST"
+>
+
+<label>
+    Name:
+    <input type="name" name="name">
+  </label>
+  <label>
+    Your email:
+    <input type="email" name="email">
+  </label>
+  <label>
+    Your message:
+    <textarea name="message"></textarea>
+  </label>
+  <!-- your other form fields go here -->
+  <button type="submit">Send</button>
+</form>
+<br>
+
+</section>
+
+
+
+<!-- FAQ Section -->
+<div style="margin-top:50px; text-align:center;">
+  <h3 style="color:#0a3d62; font-weight:bold;">Frequently Asked Questions</h3>
+
+  <details style="margin:10px auto; width:70%; text-align:left; padding:10px; border:1px solid #ccc; border-radius:8px;">
+    <summary style="font-weight:bold; color:#0a3d62; cursor:pointer;">
+      How can I apply for an internship?
+    </summary>
+    <p style="margin-top:8px;">You can send your resume to <b>job@tvktechs.com</b> with the subject "Internship Application".</p>
+  </details>
+
+  <details style="margin:10px auto; width:70%; text-align:left; padding:10px; border:1px solid #ccc; border-radius:8px;">
+    <summary style="font-weight:bold; color:#0a3d62; cursor:pointer;">
+      Do you provide remote support?
+    </summary>
+    <p style="margin-top:8px;">Yes, we offer both onsite and remote support services for clients worldwide.</p>
+  </details>
+
+  <details style="margin:10px auto; width:70%; text-align:left; padding:10px; border:1px solid #ccc; border-radius:8px;">
+    <summary style="font-weight:bold; color:#0a3d62; cursor:pointer;">
+      What services do you specialize in?
+    </summary>
+    <p style="margin-top:8px;">We focus on Full Stack Development, AI/ML, Cloud Computing, and Digital Marketing.</p>
+  </details>
+
+  <details style="margin:10px auto; width:70%; text-align:left; padding:10px; border:1px solid #ccc; border-radius:8px;">
+    <summary style="font-weight:bold; color:#0a3d62; cursor:pointer;">
+      Do you offer free consultations?
+    </summary>
+    <p style="margin-top:8px;">Yes, we provide a free 30-minute consultation to understand your requirements before starting a project.</p>
+  </details>
+
+  <details style="margin:10px auto; width:70%; text-align:left; padding:10px; border:1px solid #ccc; border-radius:8px;">
+    <summary style="font-weight:bold; color:#0a3d62; cursor:pointer;">
+      What industries do you work with?
+    </summary>
+    <p style="margin-top:8px;">We work with clients across healthcare, education, e-commerce, finance, and technology sectors.</p>
+  </details>
+
+  <details style="margin:10px auto; width:70%; text-align:left; padding:10px; border:1px solid #ccc; border-radius:8px;">
+    <summary style="font-weight:bold; color:#0a3d62; cursor:pointer;">
+      How can I contact support?
+    </summary>
+    <p style="margin-top:8px;">You can reach us via <b>job@tvktechs.com</b> or call our helpline at +91-98765-43210 (Mon–Fri, 9 AM – 6 PM).</p>
+  </details>
+
+</div>
+
+<!-- Google Map -->
+<div style="margin-top:40px; text-align:center;">
+  <h2 style="color:#0a3d62;">Our Location</h2>
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.003072010818!2d80.21763107418307!3d12.971654987343722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525d6bf54493db%3A0xac796933e0e46d84!2sTVK%20Technologies!5e0!3m2!1sen!2sin!4v1756223354307!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"> 
+    width="200%" 
+    height="300" 
+    style="border:0; border-radius:12px;" 
+    allowfullscreen="" 
+    loading="lazy">
+  </iframe>
+</div>
+
+
+
+
+  <!-- Contact Info Cards -->
+    <div class="info-card">
+      <h3>Address</h3>
+  <p><strong>TVK Technology Pvt Ltd</strong></p>
+  <p>No: 206, 2nd Floor, GST Road,<br>
+     Bharathi Nagar, Urapakkam Teashop Bus Stop,<br>
+     Urapakkam, Chennai – 603210,<br>
+     Tamil Nadu, India</p>
+  <p><strong>Contact:</strong> <a href="tel:+919443938850">+91 94439 38850</a></p>
+
+    </div>
+  </div>
+
+
+
+
+   <!-- Social Media Links with Tailwind CSS -->
+ <center>
+<div class="mt-10 text-center">
+  <h3 class="text-xl text-blue-900 font-semibold mb-4">Connect With Us</h3>
+  <div class="flex justify-center space-x-6"> <!-- space-x-6 adds clean gaps -->
+    <a href="https://www.linkedin.com/in/arul-s-77b474362/" class="hover:scale-110 transform transition duration-300">
+      <img src="images/linkdin.jpeg" alt="LinkedIn" style="width:20px; height:20px;">
+    </a>
+    <a href="https://www.facebook.com/t.vk.92895?mibextid=ZbWKwL" class="hover:scale-110 transform transition duration-300">
+      <img src="images/facebook.jpeg" alt="Facebook" style="width:20px; height:20px;">
+    </a>
+    <a href="https://www.instagram.com/tvktechs?igsh=bmk5ODIzeHBuMGJn" class="hover:scale-110 transform transition duration-300">
+      <img src="images/insta.jpeg" alt="Instagram" style="width:20px; height:20px;">
+    </a>
+  </div>
+</div></center> 
+
+  <footer>
+    <p>© 2025 TVK Technology</p>
+  </footer>
+
+</body>
+</html>

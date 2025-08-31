@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TVK Technology | Home</title>
+  <link rel="icon" type="image/png" href="images/logo.jpg">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: #f4f6f9;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+    header {
+      background: #0a3d62;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .logo img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 10px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 5px 10px;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: #ffdd59;
+      color: #0a3d62;
+      border-radius: 5px;
+    }
+
+    /* Hero Section */
+    .hero {
+  background: linear-gradient(rgba(11, 25, 63, 0.6), rgba(8, 31, 71, 0.6)),
+              url('images/background.jpg') no-repeat center center;
+  background-size: cover; /* ensures the image covers the section */
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+  border-radius: 15px;
+  margin: 20px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+    .hero h1 {
+      font-size: 50px;
+      margin-bottom: 15px;
+      animation: slideDown 1.5s ease;
+    }
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      animation: fadeIn 2.5s ease;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #ffdd59;
+      color: #0a3d62;
+      font-weight: bold;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: transform 0.3s, background 0.3s;
+      animation: bounce 3s infinite;
+    }
+    .btn:hover {
+      background: #ffeaa7;
+      transform: scale(1.1);
+    }
+
+
+    
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    @keyframes slideDown {
+      from {transform: translateY(-50px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+      40% {transform: translateY(-10px);}
+      60% {transform: translateY(-5px);}
+    }
+
+    /* Footer */
+    footer {
+      background: #0a3d62;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="images/logo.jpg" alt="TVK Logo">
+        TVK Technology
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" style="color:#ffdd59;">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="career.html">Career</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+<section class="hero">
+  <h1>Welcome to <span style="color:#007bff;">TVK Technology</span></h1>
+<p>Innovating the future with cutting-edge technology solutions.</p>
+<p>
+  At <b>TVK Technology</b>, we specialize in 
+  <span style="color:#007bff;">Full Stack Development</span>, 
+  <span style="color:#007bff;">Cloud Computing</span>, 
+  <span style="color:#007bff;">AI/ML</span>, 
+  <span style="color:#007bff;">Digital Marketing</span>, 
+  and tailored <span style="color:#007bff;">IT Solutions</span> <br>
+  that empower businesses to scale faster and smarter.
+</p>
+
+  
+  <div class="hero-buttons">
+  <a href="services.html" style="background-color: #ffdd59; color: black; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin: 5px; display: inline-block;">Explore Services</a>
+  
+  <a href="about.html" style="background-color: #ffdd59; color: black; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin: 5px; display: inline-block;">Learn More</a>
+  
+  <a href="contact.html" style="background-color: #ffdd59; color: black; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin: 5px; display: inline-block;">Get in Touch</a>
+</div>
+
+  
+  <p class="tagline">“Your trusted partner in digital transformation.”</p>
+</section>
+
+<!-- Company Highlights Section -->
+<section class="content" style="padding:60px 20px; background:#f0f4f8; border-radius:12px; margin:30px auto; max-width:1000px;">
+  <div style="display:flex; flex-wrap:wrap; align-items:center; gap:40px;">
+    
+    <!-- Image on the left -->
+    <div style="flex:1; min-width:300px;">
+      <img src="images/building.jpg" alt="TVK Technology Office" 
+           style="width:100%; border-radius:12px; display:block;">
+    </div>
+    
+    <!-- Content on the right -->
+    <div style="flex:1; min-width:300px;">
+      <h2 style="color:#0a3d62; font-size:32px; margin-bottom:25px;">Why Choose TVK Technology?</h2>
+      <p style="font-size:18px; line-height:1.8; color:#333; margin-bottom:30px;">
+      At TVK Technology, we believe in delivering more than just services—we deliver trust, innovation, and growth. Here’s why clients and professionals choose us:
+
+Expertise You Can Rely On – With a team of skilled professionals, we provide cutting-edge solutions tailored to your business needs.
+
+Innovation-Driven – We adopt the latest technologies to create smart, future-ready solutions.
+
+Client-Centered Approach – Your goals are our priority. We listen, understand, and provide solutions that truly add value.
+
+Proven Track Record – From startups to enterprises, our successful projects speak for our commitment to quality.
+
+Continuous Support – Our relationship doesn’t end with project delivery. We provide ongoing support to ensure your growth.
+
+ Choose TVK Technology – where ideas meet innovation and businesses achieve excellence.
+      </p>
+
+     <!-- Highlights with horizontal moving animation -->
+<div style="overflow:hidden; margin-top:30px; background:#f9f9f9; padding:20px 0;">
+  <div class="scrolling-boxes">
+    <div class="box">
+      <h3>Innovation</h3>
+      <p>Implementing modern solutions to drive digital transformation.</p>
+    </div>
+    <div class="box">
+      <h3>Excellence</h3>
+      <p>Delivering top-quality services with a focus on client satisfaction.</p>
+    </div>
+    <div class="box">
+      <h3>Teamwork</h3>
+      <p>Collaborating effectively to achieve business and tech goals.</p>
+    </div>
+  </div>
+</div>
+
+<style>
+  .scrolling-boxes {
+    display: flex;
+    width: max-content;
+    animation: scroll-left 15s linear infinite;
+  }
+
+  .box {
+    min-width: 250px;
+    margin: 0 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    flex-shrink: 0;
+  }
+
+  @keyframes scroll-left {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+  }
+</style>
+
+
+<style>
+  .scrolling-boxes {
+    display: flex;
+    gap: 25px;
+    animation: scrollHorizontal 15s linear infinite;
+  }
+
+  .box {
+    background:#fff; 
+    padding:20px; 
+    border-radius:12px; 
+    width:200px; 
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+  }
+
+  .box h3 {
+    color:#0a3d62; 
+    margin-bottom:10px;
+  }
+
+  @keyframes scrollHorizontal {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+
+  /* Optional: pause animation on hover */
+  .scrolling-boxes:hover {
+    animation-play-state: paused;
+  }
+</style>
+
+    </div>
+
+   <!-- Features Section -->
+<section style="padding:60px 20px; background:#ffffff; margin:40px auto; max-width:1200px; border-radius:12px; text-align:center;">
+  <h2 style="color:#0a3d62; font-size:32px; margin-bottom:25px;">Our Key Features</h2>
+  <p style="font-size:18px; color:#555; max-width:800px; margin:0 auto 40px;">
+    Discover what makes <strong>TVK Technology</strong> the trusted partner for businesses across industries.
+  </p>
+
+  <div class="features-grid" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:20px;">
+    <!-- Feature 1 -->
+    <div class="feature-card" style="flex:1 1 220px; text-align:center; border-radius:12px; padding:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+      <img src="images/edge (1).jpeg" alt="Innovation" style="width:100px; height:100px; object-fit:cover; margin-bottom:15px;">
+      <h3>Cutting-Edge Innovation</h3>
+      <p>We bring the latest technology trends to deliver future-ready solutions.</p>
+    </div>
+
+    <!-- Feature 2 -->
+    <div class="feature-card" style="flex:1 1 220px; text-align:center; border-radius:12px; padding:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+      <img src="images/team.jpg" alt="Teamwork" style="width:100px; height:100px; object-fit:cover; margin-bottom:15px;">
+      <h3>Expert Team</h3>
+      <p>Our skilled professionals deliver tailored IT solutions with precision.</p>
+    </div>
+
+    <!-- Feature 3 -->
+    <div class="feature-card" style="flex:1 1 220px; text-align:center; border-radius:12px; padding:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+      <img src="images/cloud.jpeg" alt="Cloud" style="width:100px; height:100px; object-fit:cover; margin-bottom:15px;">
+      <h3>Cloud & DevOps</h3>
+      <p>We accelerate digital transformation through cloud-native solutions.</p>
+    </div>
+
+    <!-- Feature 4 -->
+    <div class="feature-card" style="flex:1 1 220px; text-align:center; border-radius:12px; padding:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+      <img src="images/247.jpeg" alt="Support" style="width:100px; height:100px; object-fit:cover; margin-bottom:15px;">
+      <h3>24/7 Support</h3>
+      <p>Dedicated assistance to keep your business running without disruption.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<style>
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+  }
+
+  .feature-card {
+    background: #f4f6f9;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.4s, box-shadow 0.4s, opacity 1s;
+    opacity: 0; /* start invisible */
+    transform: translateY(30px); /* slight downward */
+  }
+
+  .feature-card img {
+    width: 60px;
+    margin-bottom: 15px;
+    transition: transform 0.4s;
+  }
+
+  .feature-card h3 {
+    color: #0a3d62;
+    margin-bottom: 10px;
+  }
+
+  /* Hover animation */
+  .feature-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  }
+
+  .feature-card:hover img {
+    transform: rotate(10deg) scale(1.1);
+  }
+
+  /* Scroll animation */
+  .feature-card.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+
+<script>
+  // Scroll animation logic
+  document.addEventListener("scroll", function () {
+    let elements = document.querySelectorAll(".feature-card");
+    let windowHeight = window.innerHeight;
+
+    elements.forEach(el => {
+      let position = el.getBoundingClientRect().top;
+      if (position < windowHeight - 100) {
+        el.classList.add("show");
+      }
+    });
+  });
+</script>
+
+</section>
+
+<style>
+  /* Hover Effect */
+  section div div:hover {
+    transform: translateY(-8px);
+  }
+</style>
+
+    
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 TVK Technology. All rights reserved.</p>
+
+
+  </footer>
+</body>
+</html>
